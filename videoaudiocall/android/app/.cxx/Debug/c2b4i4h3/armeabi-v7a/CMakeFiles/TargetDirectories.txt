@@ -1,0 +1,2 @@
+C:/Users/anuvi/AndroidStudioProjects/videoaudiocall/android/app/.cxx/Debug/c2b4i4h3/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/anuvi/AndroidStudioProjects/videoaudiocall/android/app/.cxx/Debug/c2b4i4h3/armeabi-v7a/CMakeFiles/rebuild_cache.dir
